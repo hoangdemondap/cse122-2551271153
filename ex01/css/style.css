@@ -1,6 +1,6 @@
 :root {
   --mau-nen-khung: #FFFDE7;
-  --mau-vien-khung: #9E9E9E;
+  --mau-vien-khung: #BFBFBF;
   --mau-do-dam: #D40000;
   --mau-hong-phan: #FFD9E6;
   --mau-xanh-duong: #0033CC;
@@ -22,8 +22,8 @@ body {
   box-sizing: border-box;
   background-color: var(--mau-nen-khung);
   border: 1px solid var(--mau-vien-khung);
-  padding: 24px;
   text-align: center;
+  padding: 22px 0;
 }
 
 .khung-tho h1 {
@@ -31,15 +31,16 @@ body {
   background-color: var(--mau-hong-phan);
   font-size: 26px;
   font-weight: bold;
+  line-height: 1;
   text-transform: uppercase;
   padding: 6px 0;
-  margin: 0 0 20px;
+  margin: 0 0 28px;
 }
 
 .khung-tho p {
   font-style: italic;
   font-size: 17px;
-  line-height: 1.7;
+  line-height: 1.45;
   margin: 0;
 }
 
@@ -52,8 +53,40 @@ body {
 }
 
 .khung-tho hr {
-  width: 55%;
+  width: 50%;
   border: none;
-  border-top: 1px solid var(--mau-xanh-duong);
+  border-top: 2px solid var(--mau-xanh-duong);
   margin: 18px auto;
+}
+
+@media (max-width: 640px) {
+  .khung-tho {
+    width: 100%;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .khung-tho h1 {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .khung-tho p {
+    font-size: 15px;
+    padding: 0 14px;
+  }
+
+  .khung-tho hr {
+    margin: 14px auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-nen-khung: #1E1E1E;
+    --mau-vien-khung: #555;
+    --mau-do-dam: #FF6B6B;
+    --mau-hong-phan: #7A2E3E;
+    --mau-xanh-duong: #8AB4FF;
+  }
 }
