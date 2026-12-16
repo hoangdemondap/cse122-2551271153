@@ -38,7 +38,7 @@ ex23/
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/bonohope/cse122-2551271178.git
+   git clone https://github.com/hoangdemondap/cse122-2551271153.git
    ```
 2. Mở thư mục `ex23/`.
 3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
@@ -51,4 +51,4 @@ ex23/
 - Họ tên: Nguyễn Huy Hoàng
 - MSSV: 2551271153
 - Môn học: CSE122
-- GitHub: [bonohope](https://github.com/bonohope)
+- GitHub: [hoangdemondap](https://github.com/hoangdemondap)
